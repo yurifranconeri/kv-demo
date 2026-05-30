@@ -1,0 +1,16 @@
+# requirements.txt -- add your dependencies here
+# Exemplos:
+# requests>=2.32
+#
+# Supply-chain security (produção):
+#   uv pip compile --generate-hashes requirements.in -o requirements.txt
+#   uv pip install --require-hashes -r requirements.txt
+streamlit>=1.45
+azure-identity>=1.19
+azure-keyvault-secrets>=4.9
+azure-keyvault-certificates>=4.8
+azure-keyvault-keys>=4.10
+cryptography>=43
+azure-mgmt-keyvault>=10.3
+azure-mgmt-authorization>=4.0
+python-dotenv>=1.0
